@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile</title>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/shoelace-autoloader.js"></script>
+  <link
+    rel="stylesheet"
+    media="(prefers-color-scheme:light)"
+    href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/light.css"
+  />
+  <link
+    rel="stylesheet"
+    media="(prefers-color-scheme:dark)"
+    href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/dark.css"
+    onload="document.documentElement.classList.add('sl-theme-dark');"
+  />
+  <link rel="stylesheet" href="/static/style/styles.css">
+</head>
+<body>
+<header>
+  <sl-navbar>
+    <sl-button href="/" variant="text">Home</sl-button>
+    <sl-button href="blog" variant="text">Blog</sl-button>
+    <sl-button href="todo" variant="text">Todo</sl-button>
+    <sl-button href="gallery" variant="text">Gallery</sl-button>
+    <sl-button href="profile" variant="text">Profile</sl-button>
+    <sl-button href="login" variant="text">Login</sl-button>
+  </sl-navbar>
+</header>
+
+<main>
+<h2>User Profile</h2>
+<sl-card>
+  <sl-avatar image="/static/image/profile.jpg" label="Your Name" shape="circle" size="large"></sl-avatar>
+  <h3>Your Name</h3>
+  <p>Web developer, traveler, photographer.</p>
+  <sl-divider></sl-divider>
+  <sl-input label="Username" value="yourname"></sl-input>
+  <sl-input label="Email" type="email" value="you@example.com"></sl-input>
+  <sl-textarea label="Bio">Hello, I’m a passionate developer who loves Go and front-end design.</sl-textarea>
+  <sl-button variant="primary">Save Changes</sl-button>
+</sl-card>
+</main>
+
+<footer>
+  <p>© 2025 Your Name — Built with Shoelace UI</p>
+</footer>
+</body>
+</html>

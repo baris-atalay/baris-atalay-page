@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blog</title>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/shoelace-autoloader.js"></script>
+  <link
+    rel="stylesheet"
+    media="(prefers-color-scheme:light)"
+    href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/light.css"
+  />
+  <link
+    rel="stylesheet"
+    media="(prefers-color-scheme:dark)"
+    href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/dark.css"
+    onload="document.documentElement.classList.add('sl-theme-dark');"
+  />
+  <link rel="stylesheet" href="/static/style/styles.css">
+</head>
+<body>
+<header>
+  <sl-navbar>
+    <sl-button href="/" variant="text">Home</sl-button>
+    <sl-button href="blog" variant="text">Blog</sl-button>
+    <sl-button href="todo" variant="text">Todo</sl-button>
+    <sl-button href="gallery" variant="text">Gallery</sl-button>
+    <sl-button href="profile" variant="text">Profile</sl-button>
+    <sl-button href="login" variant="text">Login</sl-button>
+  </sl-navbar>
+</header>
+
+<main>
+<h2>Latest Blog Posts</h2>
+<sl-card class="post">
+  <h3>🚀 Learning Go in 2025</h3>
+  <small>by Your Name · Aug 20, 2025</small>
+  <p>I started learning Go recently, and I’m excited about how simple and powerful it is. In this post I’ll share my first impressions...</p>
+  <sl-button variant="text">Read More</sl-button>
+</sl-card>
+
+<sl-card class="post">
+  <h3>📷 My Travel Photography</h3>
+  <small>by Your Name · Aug 10, 2025</small>
+  <p>Photography is a big part of my life. I’ll share my favorite shots from my latest trip across Europe...</p>
+  <sl-button variant="text">Read More</sl-button>
+</sl-card>
+</main>
+
+<footer>
+  <p>© 2025 Your Name — Built with Shoelace UI</p>
+</footer>
+</body>
+</html>

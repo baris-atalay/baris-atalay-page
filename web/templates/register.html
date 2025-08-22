@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register</title>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/shoelace-autoloader.js"></script>
+  <link
+    rel="stylesheet"
+    media="(prefers-color-scheme:light)"
+    href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/light.css"
+  />
+  <link
+    rel="stylesheet"
+    media="(prefers-color-scheme:dark)"
+    href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/dark.css"
+    onload="document.documentElement.classList.add('sl-theme-dark');"
+  />
+<link rel="stylesheet" href="/static/style/styles.css">
+</head>
+<body>
+<header>
+  <sl-navbar>
+    <sl-button href="/" variant="text">Home</sl-button>
+    <sl-button href="blog" variant="text">Blog</sl-button>
+    <sl-button href="todo" variant="text">Todo</sl-button>
+    <sl-button href="gallery" variant="text">Gallery</sl-button>
+    <sl-button href="profile" variant="text">Profile</sl-button>
+    <sl-button href="login" variant="text">Login</sl-button>
+  </sl-navbar>
+</header>
+
+<main>
+<sl-card class="page-card">
+    <h2>Register</h2>
+    <sl-input label="Username" required></sl-input>
+    <sl-input label="Email" type="email" required></sl-input>
+    <sl-input label="Password" type="password" required></sl-input>
+    <sl-button variant="primary">Register</sl-button>
+</sl-card>
+</main>
+
+<footer>
+  <p>© 2025 Your Name — Built with Shoelace UI</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Todo</title>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/shoelace-autoloader.js"></script>
+  <link
+    rel="stylesheet"
+    media="(prefers-color-scheme:light)"
+    href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/light.css"
+  />
+  <link
+    rel="stylesheet"
+    media="(prefers-color-scheme:dark)"
+    href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/dark.css"
+    onload="document.documentElement.classList.add('sl-theme-dark');"
+  />
+<link rel="stylesheet" href="/static/style/styles.css">
+</head>
+<body>
+<header>
+  <sl-navbar>
+    <sl-button href="/" variant="text">Home</sl-button>
+    <sl-button href="blog" variant="text">Blog</sl-button>
+    <sl-button href="todo" variant="text">Todo</sl-button>
+    <sl-button href="gallery" variant="text">Gallery</sl-button>
+    <sl-button href="profile" variant="text">Profile</sl-button>
+    <sl-button href="login" variant="text">Login</sl-button>
+  </sl-navbar>
+</header>
+
+<main>
+<h2>My Todo List</h2>
+<sl-input id="newTask" placeholder="Add new task..."></sl-input>
+<sl-button id="addTask" variant="primary">Add</sl-button>
+
+<div id="taskList">
+  <sl-checkbox>Finish website project</sl-checkbox><br>
+  <sl-checkbox checked>Learn Shoelace UI</sl-checkbox><br>
+  <sl-checkbox>Write new blog post</sl-checkbox>
+</div>
+
+<script type="module" src="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/shoelace-autoloader.js"></script>
+  const addTaskBtn = document.getElementById("addTask");
+  const newTaskInput = document.getElementById("newTask");
+  const taskList = document.getElementById("taskList");
+  addTaskBtn.addEventListener("click", () => {
+    if (newTaskInput.value.trim()) {
+      const task = document.createElement("sl-checkbox");
+      task.textContent = newTaskInput.value;
+      taskList.appendChild(task);
+      taskList.appendChild(document.createElement("br"));
+      newTaskInput.value = "";
+    }
+  });
+</script>
+</main>
+
+<footer>
+  <p>© 2025 Your Name — Built with Shoelace UI</p>
+</footer>
+</body>
+</html>

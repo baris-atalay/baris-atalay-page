@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home</title>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/shoelace-autoloader.js"></script>
+  <link
+    rel="stylesheet"
+    media="(prefers-color-scheme:light)"
+    href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/light.css"
+  />
+  <link
+    rel="stylesheet"
+    media="(prefers-color-scheme:dark)"
+    href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/dark.css"
+    onload="document.documentElement.classList.add('sl-theme-dark');"
+  />
+  <link rel="stylesheet" href="/static/style/styles.css">
+</head>
+<body>
+<header>
+  <sl-navbar>
+    <sl-button href="/" variant="text">Home</sl-button>
+    <sl-button href="blog" variant="text">Blog</sl-button>
+    <sl-button href="todo" variant="text">Todo</sl-button>
+    <sl-button href="gallery" variant="text">Gallery</sl-button>
+    <sl-button href="profile" variant="text">Profile</sl-button>
+    <sl-button href="login" variant="text">Login</sl-button>
+  </sl-navbar>
+</header>
+
+<main>
+<sl-card class="hero">
+    <img slot="image" src="/static/image/profile.jpg" alt="Profile Picture">
+    <h1>Hello, I’m Your Name 👋</h1>
+    <p>Welcome to my personal website! I’m a developer sharing my blog, projects, and gallery here.</p>
+    <sl-button href="blog" variant="primary">Read My Blog</sl-button>
+    <sl-button href="gallery">View Gallery</sl-button>
+</sl-card>
+</main>
+
+<footer>
+  <p>© 2025 Your Name — Built with Shoelace UI</p>
+</footer>
+</body>
+</html>
